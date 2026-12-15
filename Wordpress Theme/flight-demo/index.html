@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fly the Approach — Sunset International</title>
+<style>
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,INTER)}
+@font-face{font-family:Barlow;src:url(data:font/woff2;base64,BARLOW);font-weight:700}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;color:white;background:#121927;font:15px Inter,sans-serif;user-select:none;--amber:#ffb44d;--glass:#091526d9;--line:1px solid #ffffff38}
+button,select{font:600 14px Inter;color:inherit;border:var(--line);background:var(--glass);border-radius:10px;cursor:pointer;padding:13px 17px;touch-action:manipulation;transition:background .18s,transform .18s}
+button:hover,select:hover{background:#334055}button:active{transform:scale(.96)}button:focus-visible,select:focus-visible{outline:3px solid #ffd666;outline-offset:3px}
+[hidden]{display:none!important}
+#world,#world canvas,#intro,#hud,.overlay{position:absolute;inset:0;width:100%;height:100%}
+#world{background-repeat:no-repeat;background-color:#788aa4}
+#intro{background:linear-gradient(90deg,#060e20de,#0e192a9c 30%,#0000 62%),linear-gradient(0deg,#030c1db5,transparent 46%),url(data:image/webp;base64,LANDING) center/cover;display:flex;align-items:center;overflow:auto}
+#intro section{padding:5vh 0;margin-left:7vw;width:min(38vw,520px)}
+.tag{font-size:11px;letter-spacing:.18em;font-weight:650;text-transform:uppercase;display:flex;gap:12px;align-items:center;color:#ffdea1}
+.tag:before{content:'';width:32px;height:2px;background:var(--amber)}
+h1,h2{font:700 clamp(55px,7.7vw,122px)/.97 Barlow;margin:.24em 0;letter-spacing:-.02em}
+h2{font-size:clamp(40px,6vw,76px)}
+p{line-height:1.6;color:#eef1fc;margin:14px 0;max-width:370px;font-size:clamp(14px,1.15vw,18px)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#intro .row{margin:26px 0 16px}
+.primary{background:var(--amber);color:#151728;border-color:transparent;padding:15px 23px}
+.primary:hover{background:#ffcb77;transform:translateY(-2px)}
+#launch:disabled{opacity:.65;cursor:wait}
+#intro select{padding:15px;background:#101c2fe0}
+#guide{border:0;padding:8px 0;background:none;font-size:13px;text-decoration:underline;text-underline-offset:4px}
+#best{display:block;color:#d4dbec;font-size:12px;margin-top:8px}
+#footer{position:absolute;bottom:4vh;right:4vw;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+.overlay{display:grid;place-items:center;background:#09112293;backdrop-filter:blur(6px);padding:20px;overflow:auto;z-index:10}
+.card{background:#101a2bf5;max-width:515px;border:var(--line);border-radius:18px;padding:clamp(22px,4vw,44px);box-shadow:0 18px 70px #0004;margin:auto}
+.card p{font-size:14px;max-width:440px}
+.card .row{margin-top:22px}
+#hud{pointer-events:none;font-variant-numeric:tabular-nums;--inset:clamp(12px,2vw,30px)}
+#hud button,#throttle,#stick{pointer-events:auto}
+#gauges,#tools,#dock,#stick,#tip,#guidance{position:absolute}
+#gauges,#tools{display:flex;gap:10px;top:var(--inset)}
+#gauges{left:var(--inset)}#tools{right:var(--inset)}
+.metric,#tools button{display:grid;place-content:center;text-align:center;border-radius:50%;background:var(--glass);box-shadow:0 3px 12px #0003;border:var(--line)}
+.metric{width:80px;aspect-ratio:1;position:relative;line-height:1}
+.metric:before{content:'';position:absolute;inset:4px;border-radius:50%;background:conic-gradient(from 220deg,#91e1d7 var(--val),#ffffff29 0 280deg,transparent 0);mask:radial-gradient(farthest-side,transparent 91%,black 92%)}
+.metric b{font-size:21px;margin-top:4px}
+small,#guidance b,#dock button{letter-spacing:.08em;font-size:10px;font-weight:650;text-transform:uppercase}
+#tools button{width:48px;height:48px;padding:0}
+#tools svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#tools button:hover,#dock button:hover{background:#36475b}
+#guidance,#tip{left:50%;transform:translateX(-50%);background:var(--glass);border:var(--line);border-radius:10px;padding:11px 18px;text-align:center}
+#guidance{top:var(--inset);min-width:214px}#guidance b{color:#ffcf83}
+#guidance div{font-size:13px;font-weight:600;margin-top:5px}
+#tip{bottom:calc(var(--inset) + 92px);font-size:13px;max-width:88%;width:max-content;line-height:1.4}
+#dock{bottom:var(--inset);left:50%;transform:translateX(-50%);background:var(--glass);border:var(--line);border-radius:16px;padding:8px;display:flex;gap:6px;align-items:center;backdrop-filter:blur(10px)}
+#dock button,.readout{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:62px;width:84px;padding:0;background:#ffffff0b;border:var(--line);border-radius:9px;color:#d1d7e5}
+#dock strong,.readout b{color:white;font-size:14px;text-transform:none;letter-spacing:0}
+#dock [aria-pressed=true] strong{color:#74edba}#dock #brake[aria-pressed=true]{background:#cb4138}
+#dock #brake strong{color:white}
+#att{border-radius:50%;width:60px;height:60px;border:3px solid #778597;position:relative;overflow:hidden;margin:0 6px;background:#916552}
+#ball{position:absolute;inset:-70%;background:linear-gradient(#4192c4 49%,white 49% 50%,#985d3d 50%)}
+#att:after{content:'';position:absolute;width:72%;left:14%;top:47%;border-top:3px solid #ffc550;box-shadow:0 1px #522}
+#throttle{position:absolute;bottom:var(--inset);left:var(--inset);background:var(--glass);border:var(--line);border-radius:15px;padding:12px;display:grid;gap:7px;justify-items:center}
+#power{writing-mode:vertical-lr;direction:rtl;height:109px;width:30px;cursor:pointer;accent-color:#ffb44d;touch-action:none}
+#stick{right:var(--inset);bottom:var(--inset);border:2px solid #ffffff82;width:116px;aspect-ratio:1;background:#10192868;border-radius:50%;touch-action:none}
+#stick:before,#stick:after{content:'';position:absolute;inset:49.5% 10%;background:#fff5}
+#stick:after{transform:rotate(90deg)}
+#stick i{position:absolute;inset:31%;background:#ffffffcc;border-radius:50%;box-shadow:0 4px 12px #0006}
+@media(max-width:880px),(max-height:530px){
+ #hud{--inset:10px}#tools,#gauges{gap:5px}.metric{width:59px}.metric b{font-size:16px}#tools button{width:38px;height:38px}
+ #dock{gap:3px;padding:5px;border-radius:10px}#dock button,.readout{height:46px;width:60px;gap:3px}
+ #dock strong,.readout b{font-size:12px}small,#guidance b,#dock button{font-size:9px}
+ #att{width:43px;height:43px;margin:0 2px}
+ #power{height:73px}#throttle{padding:6px;gap:3px}#stick{width:80px}
+ #tip{bottom:74px;font-size:11px;padding:6px 9px}
+ #guidance{top:9px;padding:6px 9px;min-width:0}#guidance div{font-size:11px}
+ #intro section{margin-left:5vw;width:48vw;padding:20px 0}#intro .row{margin:12px 0 5px}#intro select,.primary{padding:12px;font-size:13px}
+ #footer{font-size:9px}
+}
+@media(max-width:610px){
+ #intro{background-position:65% center;align-items:flex-end}
+ #intro:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 20%,#091429ee 71%)}
+ #intro section{width:90%;position:relative;margin-block:auto 12px}
+ #intro h1{font-size:clamp(46px,11vw,66px);max-width:340px}
+ #intro p{margin:8px 0;max-width:320px}
+ #footer{display:none}
+ #guidance{top:80px;min-width:180px}
+ #att{display:none}#dock button,.readout{width:clamp(47px,15vw,67px)}
+ #stick,#throttle{bottom:84px}#tip{bottom:216px}
+}
+@media(max-height:425px){
+ #intro h1{font-size:42px}#intro p{font-size:12px}#intro .tag{font-size:9px}
+ #stick{width:68px}#att{display:none}#guidance{top:8px}#tip{bottom:70px}
+}
+@media(max-width:610px) and (max-height:440px){#tip,#guidance{display:none}#stick,#throttle{bottom:74px}#power{height:50px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#intro{align-items:safe center}
+#intro section{width:min(450px,90vw)}
+#intro .row{margin:12px 0}
+#modes{display:flex;gap:4px;background:#0a1324bb;padding:4px;border-radius:13px;width:min(355px,100%)}
+#modes button{flex:1;background:transparent;border:0;padding:11px}
+#modes [aria-pressed=true]{background:#f8fafc;color:#152132}
+#intro #level{max-width:100%}
+#hud.free #dock button{display:none}
+#hud.free #dock{padding:6px}
+#hud.free #att{display:block}
+@media(max-height:530px){#intro section{padding:12px 0}#intro h1{font-size:36px}#intro h1 br{display:none}#intro h1 br:after{content:' '}#intro p{margin:6px 0}#modes button{padding:7px}#intro .row{margin:6px 0}}
+@media(max-width:610px) and (max-height:440px){#guidance{display:block;top:62px;padding:4px 6px}#guidance div{margin:1px;font-size:10px}}
+</style>
+<div id="world"></div>
+<div id="intro"><section>
+<div class="tag">Sunset International</div>
+<h1>Fly the <br>Approach</h1>
+<p id="brief"></p>
+<div id="modes" role="group" aria-label="Flight mode"><button id="landing" aria-pressed="true">Landing</button><button id="free" aria-pressed="false">Freestyle</button></div>
+<div class="row"><select id="level" aria-label="Level"></select>
+<button class="primary" id="launch" disabled>Loading…</button></div>
+<button id="guide">How to fly</button>
+<span id="best"></span></section>
+<div id="footer">Bill Frank &nbsp; / &nbsp; Flight simulator</div></div>
+<div id="hud" hidden>
+ <div id="gauges"><div class="metric"><small>ALT FT</small><b id="alt">0</b></div><div class="metric"><small>KIAS</small><b id="spd">0</b></div></div>
+ <div id="guidance"><b id="stage"></b><div id="message"></div></div>
+ <div id="tools">
+ <button id="camera" aria-label="Change camera (C)" title="Camera · C"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q2 0 2 2v11q0 2-2 2H3q-2 0-2-2V8q0-2 2-2"/><circle cx="12" cy="13" r="4"/></svg></button>
+ <button id="audio" aria-label="Toggle sound (M)" title="Sound · M"><svg viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2Z"/><path id="wave" d="m16 9 6 6m0-6-6 6"/></svg></button>
+ <button id="pause" aria-label="Pause (P)" title="Pause · P"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+ </div>
+ <div id="tip"></div>
+ <label id="throttle"><b id="pct"></b><input aria-label="Throttle" type="range" id="power" min="0" max="100" value="45"><small>Power</small></label>
+ <div id="dock">
+ <div id="att"><div id="ball"></div></div>
+ <div class="readout"><small>V/S</small><b id="vs"></b></div>
+ <button id="gear" title="Gear · G">Gear<strong>Down</strong></button>
+ <button id="flaps" title="Flaps · F">Flaps<strong>Full</strong></button>
+ <button id="brake" title="Wheel brakes · B">Brakes<strong>Off</strong></button>
+ <button id="go" title="Go around · Space">TO/GA<strong>Climb</strong></button>
+ </div>
+ <div id="stick" aria-label="Flight stick"><i></i></div>
+</div>
+<div class="overlay" id="modal" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="title">
+<div class="tag" id="status"></div><h2 id="title"></h2><div id="description"></div>
+<div class="row"><button id="next" class="primary">Resume</button><button id="restart">Restart</button><button id="exit">Menu</button></div>
+</div></div>
+<script>SCRIPT</script>
+<script type="text/plain" id="licenses">CREDITS</script>
+</html>

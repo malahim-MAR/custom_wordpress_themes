@@ -1,0 +1,148 @@
+[
+  false,
+  1,
+  5,
+  'result',
+  undefined,
+  '0.0',
+  '0.00',
+  '50.47',
+  'Welcome to Sunset',
+  96
+]
+[
+  false,
+  2,
+  5,
+  'result',
+  undefined,
+  '0.0',
+  '0.00',
+  '50.47',
+  'Welcome to Sunset',
+  93
+]
+[
+  false,
+  3,
+  5,
+  'result',
+  undefined,
+  '0.0',
+  '0.00',
+  '50.47',
+  'Welcome to Sunset',
+  90
+]
+[
+  false,
+  4,
+  5,
+  'result',
+  undefined,
+  '0.0',
+  '0.00',
+  '50.48',
+  'Welcome to Sunset',
+  88
+]
+[
+  false,
+  5,
+  5,
+  'result',
+  undefined,
+  '0.0',
+  '0.00',
+  '50.48',
+  'Welcome to Sunset',
+  87
+]
+[
+  true,
+  1,
+  5,
+  'result',
+  undefined,
+  '154.0',
+  '1.91',
+  '61.53',
+  'Route complete',
+  undefined
+]
+[
+  true,
+  2,
+  5,
+  'result',
+  undefined,
+  '155.5',
+  '-1.06',
+  '69.11',
+  'Route complete',
+  undefined
+]
+[
+  true,
+  3,
+  5,
+  'result',
+  undefined,
+  '153.3',
+  '3.24',
+  '72.83',
+  'Route complete',
+  undefined
+]
+[
+  true,
+  4,
+  5,
+  'result',
+  undefined,
+  '152.9',
+  '4.04',
+  '80.33',
+  'Route complete',
+  undefined
+]
+[
+  true,
+  5,
+  5,
+  'result',
+  undefined,
+  '157.4',
+  '-4.71',
+  '88.93',
+  'Route complete',
+  undefined
+]
+[
+  false,          1,
+  5,              'result',
+  'Hard landing', '164.4',
+  '-3.12',        '42.37',
+  'Hard landing', undefined
+]
+[
+  false,          1,
+  5,              'flight',
+  'Hard landing', '134.1',
+  '-9.93',        '37.70',
+  'Hard landing', undefined
+]
+[
+  true,           1,
+  0,              'flight',
+  undefined,      '155.0',
+  '0.00',         '0.00',
+  'Hard landing', undefined
+]
+[
+  false,          1,
+  0,              'flight',
+  undefined,      '130.0',
+  '-3.51',        '0.00',
+  'Hard landing', undefined
+]
