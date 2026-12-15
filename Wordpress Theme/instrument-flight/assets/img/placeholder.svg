@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke="white" stroke-opacity=".45">
+<circle cx="180" cy="180" r="156"/><circle cx="180" cy="180" r="148" stroke-dasharray="1 7" stroke-width="9" pathLength="960"/>
+<circle cx="180" cy="180" r="141" stroke-dasharray="1 39" stroke-width="16" pathLength="960"/><path fill="#f7c948" d="m172 14 8 16 8-16Z"/>
+</svg>

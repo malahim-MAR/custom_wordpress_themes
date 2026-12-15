@@ -1,0 +1,187 @@
+[Tue Dec 15 23:52:59 2026] PHP 8.2.12 Development Server (http://127.0.0.1:8791) started
+[Tue Dec 15 23:54:22 2026] 127.0.0.1:49953 Accepted
+[Tue Dec 15 23:54:23 2026] [32m127.0.0.1:49953 [200]: GET /[0m
+[Tue Dec 15 23:54:23 2026] 127.0.0.1:49953 Closing
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:53482 Accepted
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:53482 [200]: GET /[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:53482 Closing
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60037 Accepted
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60038 Accepted
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:60037 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60039 Accepted
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:60038 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60040 Accepted
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:60039 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60041 Accepted
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:60040 [200]: GET /wp-content/themes/instrument-flight/assets/img/flight.webp[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60037 Closing
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:60041 [200]: GET /wp-content/themes/instrument-flight/assets/js/main.js?ver=1.3.0[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60038 Closing
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60039 Closing
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60040 Closing
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60041 Closing
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60042 Accepted
+[Tue Dec 15 23:55:07 2026] [32m127.0.0.1:60042 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn.webp[0m
+[Tue Dec 15 23:55:07 2026] 127.0.0.1:60042 Closing
+[Tue Dec 15 23:55:08 2026] 127.0.0.1:60043 Accepted
+[Tue Dec 15 23:55:08 2026] 127.0.0.1:60044 Accepted
+[Tue Dec 15 23:55:08 2026] [32m127.0.0.1:60044 [200]: GET /wp-content/themes/instrument-flight/assets/img/cover-small.webp[0m
+[Tue Dec 15 23:55:08 2026] [32m127.0.0.1:60043 [200]: GET /wp-content/themes/instrument-flight/assets/img/approach.jpg[0m
+[Tue Dec 15 23:55:08 2026] 127.0.0.1:60045 Accepted
+[Tue Dec 15 23:55:08 2026] [32m127.0.0.1:60045 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:55:08 2026] 127.0.0.1:60044 Closing
+[Tue Dec 15 23:55:08 2026] 127.0.0.1:60043 Closing
+[Tue Dec 15 23:55:08 2026] 127.0.0.1:60045 Closing
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:50028 Accepted
+[Tue Dec 15 23:55:09 2026] [32m127.0.0.1:50028 [200]: GET /?page_id=5[0m
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:50028 Closing
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64753 Accepted
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64754 Accepted
+[Tue Dec 15 23:55:09 2026] [32m127.0.0.1:64753 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64755 Accepted
+[Tue Dec 15 23:55:09 2026] [32m127.0.0.1:64754 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64756 Accepted
+[Tue Dec 15 23:55:09 2026] [32m127.0.0.1:64755 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:55:09 2026] [32m127.0.0.1:64756 [200]: GET /wp-content/themes/instrument-flight/assets/js/main.js?ver=1.3.0[0m
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64753 Closing
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64754 Closing
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64755 Closing
+[Tue Dec 15 23:55:09 2026] 127.0.0.1:64756 Closing
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64757 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:64757 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64757 Closing
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64758 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:64758 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn.webp[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64759 Accepted
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64758 Closing
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:64759 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn-small.webp[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64759 Closing
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64760 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:64760 [200]: GET /wp-content/themes/instrument-flight/assets/img/cover-small.webp[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64760 Closing
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64761 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:64761 [200]: GET /?page_id=6[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:64761 Closing
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:57696 Accepted
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:57697 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:57696 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:57698 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:57697 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:55:10 2026] 127.0.0.1:57699 Accepted
+[Tue Dec 15 23:55:10 2026] [32m127.0.0.1:57698 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:57699 [200]: GET /wp-content/themes/instrument-flight/assets/js/main.js?ver=1.3.0[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57696 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57697 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57698 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57699 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57700 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:57700 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57700 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57701 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:57701 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn.webp[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57701 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57702 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:57702 [200]: GET /wp-content/themes/instrument-flight/assets/img/cover-small.webp[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57702 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57703 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:57703 [200]: GET /?page_id=7[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:57703 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58109 Accepted
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58110 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58109 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58111 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58110 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58112 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58111 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58112 [200]: GET /wp-content/themes/instrument-flight/assets/js/main.js?ver=1.3.0[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58109 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58110 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58111 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58112 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58113 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58113 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58113 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58114 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58114 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn.webp[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58114 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58115 Accepted
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58116 Accepted
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58115 [200]: GET /wp-content/themes/instrument-flight/assets/img/cover-small.webp[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58115 Closing
+[Tue Dec 15 23:55:11 2026] [32m127.0.0.1:58116 [200]: GET /wp-content/themes/instrument-flight/assets/img/sky.webp[0m
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58116 Closing
+[Tue Dec 15 23:55:11 2026] 127.0.0.1:58117 Accepted
+[Tue Dec 15 23:55:12 2026] [32m127.0.0.1:58117 [200]: GET /?page_id=8[0m
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:58117 Closing
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50550 Accepted
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50551 Accepted
+[Tue Dec 15 23:55:12 2026] [32m127.0.0.1:50550 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50552 Accepted
+[Tue Dec 15 23:55:12 2026] [32m127.0.0.1:50551 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:55:12 2026] [32m127.0.0.1:50552 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50550 Closing
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50551 Closing
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50552 Closing
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50553 Accepted
+[Tue Dec 15 23:55:12 2026] [32m127.0.0.1:50553 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:55:12 2026] 127.0.0.1:50553 Closing
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:56776 Accepted
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:56776 [200]: GET /[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:56776 Closing
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52440 Accepted
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52441 Accepted
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:52440 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52442 Accepted
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:52441 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52443 Accepted
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:52442 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52444 Accepted
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:52443 [200]: GET /wp-content/themes/instrument-flight/assets/img/flight.webp[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52440 Closing
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:52444 [200]: GET /wp-content/themes/instrument-flight/assets/js/main.js?ver=1.3.0[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52441 Closing
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52442 Closing
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52443 Closing
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52444 Closing
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52445 Accepted
+[Tue Dec 15 23:56:11 2026] [32m127.0.0.1:52445 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn.webp[0m
+[Tue Dec 15 23:56:11 2026] 127.0.0.1:52445 Closing
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52446 Accepted
+[Tue Dec 15 23:56:12 2026] [32m127.0.0.1:52446 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52446 Closing
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52447 Accepted
+[Tue Dec 15 23:56:12 2026] [32m127.0.0.1:52447 [200]: GET /wp-content/themes/instrument-flight/assets/img/cover-small.webp[0m
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52447 Closing
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52448 Accepted
+[Tue Dec 15 23:56:12 2026] [32m127.0.0.1:52448 [200]: GET /wp-content/themes/instrument-flight/assets/img/approach.jpg[0m
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52448 Closing
+[Tue Dec 15 23:56:12 2026] 127.0.0.1:52449 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:52449 [200]: GET /[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:52449 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57918 Accepted
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57919 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57918 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/barlow.woff2[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57920 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57919 [200]: GET /wp-content/themes/instrument-flight/assets/fonts/inter.woff2[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57921 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57920 [200]: GET /wp-content/themes/instrument-flight/assets/css/main.css?ver=1.3.0[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57922 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57921 [200]: GET /wp-content/themes/instrument-flight/assets/img/flight.webp[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57918 Closing
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57922 [200]: GET /wp-content/themes/instrument-flight/assets/js/main.js?ver=1.3.0[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57919 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57920 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57921 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57922 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57923 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57923 [200]: GET /wp-content/themes/instrument-flight/assets/img/dawn.webp[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57923 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57924 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57924 [200]: GET /wp-includes/js/wp-emoji-release.min.js?ver=6.8.3[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57924 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57925 Accepted
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57926 Accepted
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57925 [200]: GET /wp-content/themes/instrument-flight/assets/img/cover-small.webp[0m
+[Tue Dec 15 23:56:13 2026] [32m127.0.0.1:57926 [200]: GET /wp-content/themes/instrument-flight/assets/img/approach.jpg[0m
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57925 Closing
+[Tue Dec 15 23:56:13 2026] 127.0.0.1:57926 Closing

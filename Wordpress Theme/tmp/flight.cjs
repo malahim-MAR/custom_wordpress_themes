@@ -1,0 +1,7 @@
+const fs=require('fs'),dir='../instrument-flight/';
+const file=dir+'assets/css/main.css';
+let s=fs.readFileSync(file,'utf8').replace('stroke-dasharray:1;animation:trail 13s ease-in-out alternate infinite','').replace('animation:glide 13s ease-in-out alternate infinite;','').replace('.track{position:absolute;', '.track{animation:glide 13s ease-in-out alternate infinite;position:absolute;').replace(/@keyframes mobileglide[^\n]+\n@keyframes trail[^\n]+\n@keyframes glide[^\n]+/,'@keyframes glide{0%{transform:translate(-10%,29%)}50%{transform:translate(-5%,18%)}100%{transform:none}}').replace('.track img{animation-name:mobileglide}', '').replace('bottom:5%;height:21%', 'bottom:6%;height:20%').replace('translate(-10%,29%)','translate(-8%,17%)').replace('translate(-5%,18%)','translate(-4%,11%)');
+fs.writeFileSync(file,s);
+const js=dir+'assets/js/simulator.js';
+s=fs.readFileSync(js,'utf8').replace("const white=", "let compact=false;\nconst resize=()=>{compact=screen.clientWidth<540};\nresize();window.addEventListener('resize',resize);\nconst white=").replace(" ctx.font='bold '"," if(compact&&size>=18)size=Math.min(size*1.34,42);\n ctx.font='bold '").replace("if(i<0||y<102","if((compact&&i%2)||i<0||y<102").replace("for(let i=-2;i<=2;i++)text(String","for(let i=-2;i<=2;i++)if(!compact||i%2===0)text(String").replace("box(320,112,320,42,dark);text(f.call,480,141,22","box(275,110,410,44,dark);text(f.call,480,142,22");
+fs.writeFileSync(js,s);

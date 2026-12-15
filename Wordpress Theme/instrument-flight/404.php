@@ -1,0 +1,1 @@
+<?php get_header(); ?><section class="reading pad"><div class="label">404</div><h1>Page off course</h1><p>We couldn’t find that page. Try a search or <a href="<?php echo esc_url(home_url('/')); ?>">return home</a>.</p><?php get_search_form(); ?></section><?php get_footer(); ?>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -5 180 145">
+<defs><filter id="prop"><feGaussianBlur stdDeviation="1.8"/></filter><linearGradient id="body" x2=".25" y2="1"><stop stop-color="white"/><stop offset=".46" stop-color="#ffe8dd"/><stop offset=".7" stop-color="#cf91b0"/><stop offset="1" stop-color="#44366d"/></linearGradient></defs>
+<g transform="rotate(-24 90 60)" fill="url(#body)" stroke="#ffd0da" stroke-width=".9">
+<path d="M85 55L50 3Q55 -1 65 2L115 53L68 116Q62 118 53 114L88 65Z"/>
+<path d="M12 60L4 43L12 42L42 60L11 78H5Z"/>
+<path d="M7 60Q54 51 99 49Q137 48 159 60Q139 73 99 71Q54 69 7 60"/>
+<path d="M13 60L9 29L18 30L43 60Z"/>
+<path fill="#20214a" d="M122 52L132 56L126 59L118 55Z"/>
+<path d="M69 58H115" stroke="#302358" stroke-width="4" stroke-dasharray="5 4"/>
+<path d="M38 63H142" stroke="#a43e75"/>
+<ellipse filter="url(#prop)" cx="151" cy="60" rx="7" ry="33" opacity=".31"/>
+<path d="M150 31L152 89" stroke-width="4" stroke="#ff996b" opacity=".7"></path>
+</g></svg>

@@ -1,0 +1,53 @@
+/* Dedicated flight display */
+body.simulator{margin:0!important;overflow:hidden;background:#0a1124;color:white}
+.simulator .game{position:fixed;inset:0;isolation:isolate;background:#101938 url(../img/sky.webp) center/cover;--top:max(18px,env(safe-area-inset-top));--side:max(20px,env(safe-area-inset-left),env(safe-area-inset-right));--bottom:max(18px,env(safe-area-inset-bottom))}
+.game canvas,.brief{position:absolute;inset:0;width:100%;height:100%}
+.game canvas{display:block;outline-offset:-4px;touch-action:none}
+.game:not(.playing) canvas,.game:not(.playing) .controls,.game:not(.playing) #pause,.game:not(.playing) .console span{display:none}
+.game button,.game .back,.game select{background:#0c1538b8;backdrop-filter:blur(12px);color:white;border:1px solid #ffffff4a;min-height:44px;border-radius:7px;font-size:14px;padding:10px 16px;touch-action:manipulation;user-select:none}
+.game .back{position:absolute;left:var(--side);top:var(--top);z-index:4;display:flex;align-items:center;gap:10px;line-height:1.2}
+.game .back span{font-size:19px}
+.game button:hover,.game .back:hover,.game select:hover{background:#2e3c64}
+.game button[aria-pressed=true]{background:#c3ede6;color:var(--navy)}
+.game option{background:#0d1936;color:white}
+.brief{display:grid;place-items:center;overflow:auto;padding:calc(var(--top) + 58px) var(--side) calc(var(--bottom) + 16px);background:linear-gradient(110deg,#030b23e8 10%,#101933ba 42%,#131b3722 88%);z-index:1}
+.briefing{width:min(88%,1140px);animation:enter .65s var(--ease)}
+.brief .label{color:#ffe3bc}
+.brief h1{margin:0 0 .25em;font-size:clamp(3rem,6.6vw,6.8rem);color:white}
+.brief p{max-width:455px;margin-bottom:26px;line-height:1.6}
+.brief label{display:inline-block;margin:0 8px 12px 0}
+.brief .row{display:inline-flex;gap:10px}
+.game #start{background:white;color:var(--navy);font-weight:650;padding-inline:25px}
+.game #start:hover{background:#ffdeb6;transform:translateY(-2px)}
+.game #best{display:block;margin:4px 0 24px;color:#e0e5f2;font-variant-numeric:tabular-nums}
+.game details{max-width:460px;border-color:#ffffff4d}
+.game summary{color:white;font-size:14px;padding:10px 0}
+.game details p{font-size:14px;margin:0 0 16px}
+.console{position:absolute;right:var(--side);top:var(--top);display:flex;gap:8px;z-index:3}
+.console span{position:fixed;left:50%;top:calc(var(--top) + 64px);transform:translateX(-50%);background:#08162bc9;border-radius:6px;padding:5px 12px;font-size:14px;font-weight:550;text-align:center;color:#fff2d9;width:max-content;max-width:90%}
+.controls{position:absolute;bottom:var(--bottom);left:var(--side);right:var(--side);display:flex;gap:18px;align-items:center;justify-content:center}
+.controls .row{justify-content:center;gap:7px}
+.controls button{font-variant-numeric:tabular-nums;min-width:75px}
+.stick{position:relative;width:96px;aspect-ratio:1;border-radius:50%;background:#0a142f99;border:1px solid #ffffff6e;flex:none;touch-action:none}
+.stick i{position:absolute;inset:30%;border-radius:50%;background:#ffffffdd;box-shadow:0 3px 10px #09132c55}
+@media(pointer:fine) and (min-width:901px){.stick{display:none}}
+@media(max-width:740px),(max-height:490px){
+ .simulator .game{--side:max(10px,env(safe-area-inset-left),env(safe-area-inset-right));--top:max(9px,env(safe-area-inset-top));--bottom:max(10px,env(safe-area-inset-bottom))}
+ .brief{background:#030c27ad}
+ .briefing{width:min(96%,460px)}
+ .game button,.game .back,.game select{font-size:12px;min-height:40px;padding:8px 10px}
+ .game .back{gap:6px}.console{gap:6px}
+ .console span{font-size:12px;top:calc(var(--top) + 50px)}
+ .controls{gap:12px}.controls .row{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+ .controls button{min-width:0;padding-inline:6px}
+ .stick{width:82px}
+}
+@media(max-width:385px){.controls{gap:6px}.stick{width:70px}.controls button{font-size:11px;padding-inline:3px}}
+@media(max-height:490px) and (min-width:531px){
+ .controls .row{display:flex}
+ .controls{bottom:var(--bottom);gap:8px}
+ .stick{width:60px}.controls button{padding:6px;min-height:36px}
+ .console span{top:var(--top);max-width:36%;font-size:11px}
+ .briefing{width:85%}.brief h1{font-size:38px}.brief p{font-size:13px;margin-bottom:10px}
+ .brief .label{display:none}.game #best{margin-bottom:4px}
+}

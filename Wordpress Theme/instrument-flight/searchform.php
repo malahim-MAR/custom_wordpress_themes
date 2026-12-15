@@ -1,0 +1,1 @@
+<form role="search" method="get" action="<?php echo esc_url(home_url('/')); ?>"><input type="search" aria-label="Search the site" name="s" value="<?php echo esc_attr(get_search_query(false)); ?>" placeholder="Search…" required><button>Search</button></form>
