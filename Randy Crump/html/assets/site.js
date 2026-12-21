@@ -6,29 +6,74 @@
   const menu = $('.menu-toggle');
   const nav = $('#navigation');
 
-  function setNavigation(open) {
-    menu.setAttribute('aria-expanded', String(open));
-    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-    nav.classList.toggle('is-open', open);
+  const compact = matchMedia('(max-width: 980px)');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Move the real navigation into a modal on small screens. Its links, current
+  // page and keyboard order stay in sync with the desktop navigation.
+  const drawer = document.createElement('dialog');
+  drawer.id = 'site-drawer';
+  drawer.setAttribute('aria-label', 'Site menu');
+  drawer.innerHTML = `
+    <div class="drawer-bar">
+      <a href="index.html" class="signature">Randy Crump</a>
+      <button type="button" class="circle" aria-label="Close navigation"></button>
+    </div>
+    <div class="drawer-base">
+      <button class="btn" type="button">Get the Book</button>
+      <img class="skyline" src="assets/images/milwaukee.webp" alt="" width="2172" height="724" loading="lazy">
+    </div>`;
+  const closeMenu = $('.drawer-bar button', drawer);
+  closeMenu.append($('svg:last-child', menu).cloneNode(true));
+  const menuOrder = $('.drawer-base button', drawer);
+  menuOrder.prepend($('.masthead .buy svg').cloneNode(true));
+  document.body.append(drawer);
+  menu.setAttribute('aria-controls', drawer.id);
+  menu.setAttribute('aria-haspopup', 'dialog');
+
+  function returnNavigation() {
+    if (drawer.open || !drawer.contains(nav)) return;
+    $('.nav-actions').before(nav);
+    menu.setAttribute('aria-expanded', 'false');
+    menu.setAttribute('aria-label', 'Open navigation');
   }
-  menu.addEventListener('click', event => {
-    const open = !nav.classList.contains('is-open');
-    setNavigation(open);
-    if (open && event.detail === 0) $('a', nav).focus();
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
-      setNavigation(false);
-      menu.focus();
+
+  async function hideMenu(immediate = false) {
+    if (!drawer.open) return;
+    if (!immediate && !reducedMotion.matches && drawer.animate) {
+      const exit = drawer.animate(
+        [{ transform: getComputedStyle(drawer).transform }, { transform: 'translateX(100%)' }],
+        { duration: 260, easing: 'cubic-bezier(.55,0,.85,.6)' }
+      );
+      await exit.finished.catch(() => {});
     }
+    drawer.close();
+    returnNavigation();
+  }
+
+  menu.addEventListener('click', () => {
+    if (!compact.matches || drawer.open) return;
+    $('.drawer-base', drawer).before(nav);
+    menu.setAttribute('aria-expanded', 'true');
+    menu.setAttribute('aria-label', 'Close navigation');
+    drawer.showModal();
+    drawer.scrollTop = 0;
+    $('a', nav).focus({ preventScroll: true });
   });
-  document.addEventListener('click', event => {
-    if (!menu.contains(event.target)) setNavigation(false);
+  closeMenu.addEventListener('click', () => hideMenu());
+  drawer.addEventListener('cancel', event => {
+    event.preventDefault();
+    hideMenu();
   });
-  document.addEventListener('focusin', event => {
-    if (nav.classList.contains('is-open') && !event.target.closest('.masthead')) setNavigation(false);
+  drawer.addEventListener('close', returnNavigation);
+  drawer.addEventListener('click', event => {
+    if (event.target.closest('a')) hideMenu(true);
   });
-  matchMedia('(min-width: 981px)').addEventListener('change', () => setNavigation(false));
+  menuOrder.addEventListener('click', () => {
+    hideMenu(true);
+    $('.masthead .buy').click();
+  });
+  compact.addEventListener('change', () => hideMenu(true));
 
   all('[data-dialog]').forEach(button => {
     button.addEventListener('click', () => {
@@ -57,7 +102,6 @@
   }
 
   // Keep the document readable before scripts run, on reload at an anchor and in print.
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const running = new Set();
   const entrance = [{ opacity: 0.12, translate: '0 24px' }, { opacity: 1, translate: '0 0' }];
   function play(node, frames = entrance, duration = 640, delay = 0) {
@@ -69,13 +113,43 @@
     animation.onfinish = animation.oncancel = () => running.delete(animation);
   }
 
+  // One reveal per picture as it comes into view. Keep off-screen images
+  // visible by default for printing, reduced motion and browsers without JS.
+  function revealImage(image) {
+    if (reducedMotion.matches || !image.getClientRects().length) return;
+    if (!image.complete) {
+      image.addEventListener('load', () => revealImage(image), { once: true });
+      return;
+    }
+    play(image, [
+      { clipPath: 'inset(0 100% 0 0)', opacity: .4 },
+      { clipPath: 'inset(0 0% 0 0)', opacity: image.matches('.skyline') ? .9 : 1 }
+    ], 1050);
+  }
+
+  let pictures;
+  function watchPictures(parent) {
+    if (pictures) all('img', parent).forEach(image => pictures.observe(image));
+  }
+
   if ('IntersectionObserver' in window) {
+    pictures = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        pictures.unobserve(target);
+        revealImage(target);
+      }
+    });
+    watchPictures(document);
+    // Hidden gallery slides, menus and pop-ups get a fresh reveal on reuse.
+    all('dialog').forEach(dialog => dialog.addEventListener('close', () => watchPictures(dialog)));
+
     const watched = [
       '.hero-text > *', '.book-stage', '.quotation .wrap', '.copy', '.author-photo',
       '.gallery', '.numbers > div', '.history > .eyebrow', '.history > h2', '.timeline li',
-      '.press-feature', '.section-head', '.post', '.contents > details', '.work .wrap > *:not(.work-items)',
+      '.press-feature', '.section-head', '.post', '.contents > details', '.work .wrap > *:not(.work-items)', '.local-story > :not(.work-items)',
       '.work-items > div', '.archives .clipping', '.blog-title', '.story:not([hidden]) > :not(.prose)',
-      '#contact-form', '.footer-invite > *', '.footer-links > *', '.copyright'
+      '#contact-form', '.footer-invite > div', '.footer-links > *', '.copyright'
     ];
     const onView = new IntersectionObserver(entries => {
       // Only stagger neighbors that enter together. Long text stays still while reading.
@@ -85,15 +159,11 @@
         onView.unobserve(target);
         if (boundingClientRect.bottom < 0 || target.closest(':target:not(body)')) return;
         const group = target.parentElement;
+        if (group.matches('.quotation')) group.classList.add('photo-visible');
         const index = siblings.get(group) || 0;
         siblings.set(group, index + 1);
         const delay = Math.min(index, 3) * 68;
-        if (target.matches('.skyline')) {
-          play(target, [
-            {clipPath:'inset(0 100% 0 0)', opacity:.4},
-            {clipPath:'inset(0 0% 0 0)', opacity:.9}
-          ], 1050);
-        } else if (target.matches('.book-stage, .author-photo, .press-feature, .gallery')) {
+        if (target.matches('.book-stage, .author-photo, .press-feature, .gallery')) {
           play(target, [
             {opacity:.25, scale:.975, translate:'0 14px'},
             {opacity:1, scale:1, translate:'0 0'}
@@ -120,11 +190,8 @@
     button.addEventListener('click', () => {
       current = (current + Number(button.dataset.step) + slides.length) % slides.length;
       slides.forEach((slide, i) => { slide.hidden = i !== current; });
-      const direction = Number(button.dataset.step);
-      play(slides[current], [
-        { opacity:.35, translate: (direction * 10) + 'px 0' },
-        { opacity:1, translate:'0 0' }
-      ], 410);
+
+      watchPictures(slides[current]);
       $('#current-photo').textContent = String(current + 1).padStart(2, '0');
     });
   });
@@ -138,6 +205,7 @@
       card.hidden = topic !== 'All' && card.dataset.topic !== topic;
       if (!card.hidden) play(card, entrance, 440, 55 * index++);
     });
+    watchPictures($('.post-grid'));
   }));
 
   // The preview prepares a draft locally. Only the visitor's email app can send it.
