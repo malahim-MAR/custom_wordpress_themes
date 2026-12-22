@@ -1,0 +1,1 @@
+<div class="work-items"><?php foreach ( rc_val( 'work.items' ) as $i => $row ) : ?> <div><img src="<?php echo rc_media_url( $row['image'] ); ?>" alt="<?php echo esc_attr( $row['alt'] ); ?>" loading="lazy"><div><h3><?php echo esc_html( $row['name'] ); ?></h3><p><?php echo rc_inline( $row['body'] ); ?></p></div></div> <?php endforeach; ?></div>

@@ -1,0 +1,23 @@
+/*
+Theme Name: Randy Crump
+Description: The author website for Beyond Our Ancestors’ Wildest Dreams. Manage its pages, media and shared sections in Author Site.
+Version: 1.0.0
+Requires at least: 6.3
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: randy-crump
+*/
+
+.gallery[data-count="0"] { display: none; }
+.gallery[data-count="1"] .gallery-bar { display: none; }
+.rc-pagination { display: flex; gap: 18px; margin-top: 42px; justify-content: center; }
+.rc-pagination .current { color: var(--rust); font-weight: bold; }
+.rc-extra:empty { display: none; }
+.rc-extra img, .prose img { max-width: 100%; height: auto; }
+.rc-extra :is(ul,ol), .prose :is(ol,ul) { padding-inline-start: 1.3em; }
+.rc-extra > * + * { margin-top: 1em; }
+.rc-static *, .rc-static *::after, .rc-static *::before { transition: none !important; animation: none !important; }
+html:has(.rc-static) { scroll-behavior: auto; }
+body.admin-bar .masthead { top: var(--wp-admin--admin-bar--height,32px); }
+body.admin-bar:not(.index):not(.about-the-book) .masthead { top: auto; }

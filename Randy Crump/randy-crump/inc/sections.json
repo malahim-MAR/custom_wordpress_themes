@@ -1,0 +1,1666 @@
+{
+  "brand": {
+    "tab": "global",
+    "label": "Header and signature",
+    "fields": {
+      "signature": [
+        "Signature",
+        "line",
+        "Randy Crump"
+      ],
+      "buy": [
+        "Order button",
+        "line",
+        "Get the Book"
+      ],
+      "skip": [
+        "Skip link",
+        "line",
+        "Skip to content"
+      ],
+      "open": [
+        "Open menu label",
+        "line",
+        "Open navigation"
+      ],
+      "close": [
+        "Close menu label",
+        "line",
+        "Close navigation"
+      ],
+      "menu": [
+        "Menu label",
+        "line",
+        "Site menu"
+      ]
+    }
+  },
+  "publisher": {
+    "tab": "global",
+    "label": "Publisher and inquiries",
+    "fields": {
+      "name": [
+        "Publisher",
+        "line",
+        "The Empire Publishers"
+      ],
+      "email": [
+        "Recipient email",
+        "email",
+        "support@theempirepublishers.com"
+      ],
+      "phone": [
+        "Telephone",
+        "line",
+        "(713) 701-9765"
+      ],
+      "subject": [
+        "Subject for book inquiries",
+        "line",
+        "Randy Crump book inquiry"
+      ],
+      "prefix": [
+        "Form email subject prefix",
+        "line",
+        "Randy Crump"
+      ]
+    }
+  },
+  "quote": {
+    "tab": "shared",
+    "label": "Quotation",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "body": [
+        "Quote",
+        "inline",
+        "Before a young person can chase a dream,<br> somebody has to make sure they know it exists."
+      ],
+      "author": [
+        "Attribution",
+        "line",
+        "Randy Crump"
+      ],
+      "image": [
+        "Background photograph",
+        "image",
+        "assets/images/princeton.jpg"
+      ]
+    }
+  },
+  "archive": {
+    "tab": "shared",
+    "label": "Magazine clipping and viewer",
+    "fields": {
+      "heading": [
+        "Heading",
+        "inline",
+        "Automation Meets Applied Service"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Mary C. Lewis, <em>Black Enterprise</em>"
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Open Original Image"
+      ],
+      "image": [
+        "Original clipping",
+        "image",
+        "assets/images/black-enterprise.png"
+      ],
+      "image_alt": [
+        "Original clipping description",
+        "line",
+        "Automation Meets Applied Service. Randy Crump, at right, and Bruce Butler watch a robotic arm at Aptech in Milwaukee."
+      ],
+      "preview": [
+        "Thumbnail description",
+        "line",
+        "Black Enterprise clipping about Randy Crump and Aptech"
+      ]
+    }
+  },
+  "order": {
+    "tab": "shared",
+    "label": "Order window",
+    "fields": {
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Get the book"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Order a copy"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Contact The Empire Publishers about pricing and availability for <em>Beyond Our Ancestors’ Wildest Dreams</em>. Ask about bulk orders for schools, book clubs and community groups."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Book Inquiry"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@contact?topic=book"
+      ],
+      "cover": [
+        "Book cover throughout the site",
+        "image",
+        "assets/images/cover.webp"
+      ],
+      "cover_alt": [
+        "Book cover throughout the site description",
+        "line",
+        "Beyond Our Ancestors’ Wildest Dreams"
+      ]
+    }
+  },
+  "excerpt": {
+    "tab": "shared",
+    "label": "Reading sample",
+    "fields": {
+      "kicker": [
+        "Small heading",
+        "inline",
+        "From the preface"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "The Size of a Dream"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "An excerpt from <em>Beyond Our Ancestors’ Wildest Dreams</em>"
+      ],
+      "prose": [
+        "Excerpt",
+        "rich",
+        "<p>I remember the boy’s face better than I remember his name.</p> <p> I sat with thirteen teenagers deep in a church van, rolling past the steel bones of what would become Miller Park, a stadium built for a future nobody in that van had ever been asked to imagine for themselves. </p> <p> I asked a simple question: “What are you going to do when you graduate from high school?” </p> <p> Silence stretched its hand out to me. And as I felt, the van felt the same. Empty. Nobody gave me an answer. So, I tried again. I asked if any of them had ever thought about the trades: the men and women right outside our windows, turning steel and blueprints into something that hadn’t existed a year earlier. </p> <p> I gave them a rope to hold onto as a guide toward a certain direction. Perhaps they needed a bit of a mental push. </p> <p> One young man looked at me as if I’d insulted him. “Mr. Crump,” he said, “that’s what you do when you can’t do anything else.” </p> <p> I have carried that sentence for twenty-seven years. The reason wasn’t that he felt that way about it; it was more that he was wrong about what it meant, and nobody had ever bothered to tell him otherwise. </p>"
+      ],
+      "buy": [
+        "Order button",
+        "line",
+        "Get the Book"
+      ],
+      "close": [
+        "Dismiss button",
+        "line",
+        "Close excerpt"
+      ]
+    }
+  },
+  "invite": {
+    "tab": "footer",
+    "label": "Speaking invitation",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Speaking & interviews"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Invite Randy <em>to speak</em>"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Bring the story of Dream Chasing to your school, book club or community event."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Get in Touch"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@contact?topic=speaking"
+      ],
+      "skyline": [
+        "Milwaukee skyline",
+        "image",
+        "assets/images/milwaukee.webp"
+      ]
+    }
+  },
+  "invite_book": {
+    "tab": "footer",
+    "label": "Invitation on the book page",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Behind the memoir"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Meet <em>Randy Crump</em>"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Get to know the Milwaukee engineer, father and mentor behind Dream Chasing."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "About the Author"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@author"
+      ]
+    }
+  },
+  "invite_contact": {
+    "tab": "footer",
+    "label": "Invitation on the contact page",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "The memoir"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Inside <em>Dream Chasing</em>"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Meet the teenagers who turned Saturday mornings at church into road trips across the country."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Explore the Book"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@book"
+      ]
+    }
+  },
+  "foot": {
+    "tab": "footer",
+    "label": "Footer links",
+    "fields": {
+      "bio": [
+        "Signature line",
+        "inline",
+        "Author of <em>Beyond Our Ancestors’ Wildest Dreams</em>"
+      ],
+      "explore": [
+        "First column heading",
+        "inline",
+        "Explore"
+      ],
+      "readers": [
+        "Second column heading",
+        "inline",
+        "For readers"
+      ],
+      "links": [
+        "Explore links",
+        "list",
+        [
+          {
+            "text": "About the Book",
+            "url": "@book"
+          },
+          {
+            "text": "About the Author",
+            "url": "@author"
+          },
+          {
+            "text": "Blog",
+            "url": "@blog"
+          },
+          {
+            "text": "Contact",
+            "url": "@contact"
+          }
+        ],
+        {
+          "text": [
+            "Link label",
+            "line"
+          ],
+          "url": [
+            "Destination",
+            "link"
+          ]
+        }
+      ],
+      "reader0": [
+        "Reader link 1 label",
+        "line",
+        "Read an Excerpt"
+      ],
+      "reader1": [
+        "Reader link 2 label",
+        "line",
+        "Get the Book"
+      ],
+      "reader2": [
+        "Reader link 3 label",
+        "line",
+        "From the Archives"
+      ],
+      "reader2_url": [
+        "Reader link 3 destination",
+        "link",
+        "@home#milestones"
+      ],
+      "reader3": [
+        "Reader link 4 label",
+        "line",
+        "FAQs"
+      ],
+      "reader3_url": [
+        "Reader link 4 destination",
+        "link",
+        "@home#faqs"
+      ]
+    }
+  },
+  "foot_home": {
+    "tab": "footer",
+    "label": "Homepage social links and credit",
+    "fields": {
+      "social": [
+        "Social heading",
+        "inline",
+        "Social Links"
+      ],
+      "instagram": [
+        "Instagram profile URL",
+        "link",
+        "#"
+      ],
+      "facebook": [
+        "Facebook profile URL",
+        "link",
+        "#"
+      ],
+      "tiktok": [
+        "TikTok profile URL",
+        "link",
+        "#"
+      ],
+      "copyright": [
+        "Copyright",
+        "line",
+        "©2026 Randy Crump. All rights reserved powered by"
+      ],
+      "credit": [
+        "Publisher link",
+        "link",
+        "https://theempirepublishers.com/"
+      ],
+      "logo": [
+        "Publisher logo",
+        "image",
+        "https://theempirepublishers.com/assets/images/logo.webp"
+      ],
+      "logo_alt": [
+        "Publisher logo description",
+        "line",
+        "empire publishers logo"
+      ]
+    }
+  },
+  "foot_inner": {
+    "tab": "footer",
+    "label": "Interior pages and copyright",
+    "fields": {
+      "location": [
+        "Location",
+        "line",
+        "Milwaukee, Wisconsin"
+      ],
+      "inquiries": [
+        "Publisher heading",
+        "inline",
+        "Book inquiries"
+      ],
+      "copyright": [
+        "Copyright",
+        "line",
+        "© 2026 Randy Crump. All rights reserved."
+      ],
+      "top": [
+        "Return link",
+        "line",
+        "Back to top"
+      ]
+    }
+  },
+  "hero": {
+    "tab": "home",
+    "label": "Hero",
+    "fields": {
+      "portrait": [
+        "Banner portrait",
+        "image",
+        "assets/images/hero_banner.png"
+      ],
+      "portrait_alt": [
+        "Banner portrait description",
+        "line",
+        "Randy Crump, author of Beyond Our Ancestors’ Wildest Dreams"
+      ],
+      "desktop": [
+        "Desktop image position",
+        "position",
+        "100"
+      ],
+      "mobile": [
+        "Phone and tablet image position",
+        "position",
+        "100"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "A memoir by Randy Crump"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Beyond Our Ancestors’<br><em>Wildest Dreams</em>"
+      ],
+      "subtitle": [
+        "Subtitle",
+        "inline",
+        "Lighting a Fire in the Mind of a Child"
+      ],
+      "explore": [
+        "Primary button label",
+        "line",
+        "Explore the Book"
+      ],
+      "explore_url": [
+        "Primary button destination",
+        "link",
+        "@book"
+      ],
+      "sample": [
+        "Excerpt button label",
+        "line",
+        "Read an Excerpt"
+      ]
+    }
+  },
+  "memoir": {
+    "tab": "home",
+    "label": "About the book",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "About the book"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "It began in a <em>church van</em>"
+      ],
+      "lead": [
+        "Introduction",
+        "inline",
+        "“What are you going to do when you graduate from high school?”"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "In 1999, Randy Crump put that question to thirteen Milwaukee teenagers. The van went quiet. For some of them, the cost of college had already settled the question."
+      ],
+      "body2": [
+        "Paragraph 2",
+        "inline",
+        "In <em>Beyond Our Ancestors’ Wildest Dreams</em>, Randy and Joann Crump tell how they started Dream Chasing. The teenagers washed cars to pay for trips, walked college campuses and met people who talked frankly about how they earned a living."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Explore the Chapters"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@book#chapters"
+      ],
+      "setting": [
+        "Book backdrop",
+        "image",
+        "assets/images/campus.webp"
+      ],
+      "stats": [
+        "Statistics",
+        "list",
+        [
+          {
+            "label": "Years on the road",
+            "number": "9"
+          },
+          {
+            "label": "Teenagers mentored",
+            "number": "107"
+          },
+          {
+            "label": "Campuses visited",
+            "number": "70+"
+          }
+        ],
+        {
+          "label": [
+            "Label",
+            "line"
+          ],
+          "number": [
+            "Number",
+            "line"
+          ]
+        }
+      ]
+    }
+  },
+  "bio": {
+    "tab": "home",
+    "label": "About the author",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "About the author"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Randy <em>Crump</em>"
+      ],
+      "lead": [
+        "Introduction",
+        "inline",
+        "As a boy in Milwaukee, Randy promised his mother he would go to college."
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "By the time he got there, he was a father himself. He and Joann raised their son, Lafayette, while they both worked toward degrees. Randy graduated from the Milwaukee School of Engineering in 1977."
+      ],
+      "body2": [
+        "Paragraph 2",
+        "inline",
+        "Today, Randy leads Prism Technical. His team has helped local businesses and workers take part in projects at Miller Park, Lambeau Field and Fiserv Forum. On Saturdays, he and Joann brought professionals into their church basement so teenagers could ask them about their careers."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "More About Randy"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@author"
+      ],
+      "portrait": [
+        "Author photograph",
+        "image",
+        "assets/images/randy-crump.webp"
+      ],
+      "portrait_alt": [
+        "Author photograph description",
+        "line",
+        "Randy Crump smiling in a suit and striped tie"
+      ],
+      "snapshot": [
+        "Inset photograph",
+        "image",
+        "assets/images/randy-lafayette.jpg"
+      ],
+      "snapshot_alt": [
+        "Inset photograph description",
+        "line",
+        "Randy and his son Lafayette around 1977"
+      ],
+      "credit": [
+        "Photo credit",
+        "line",
+        "Photo via Milwaukee School of Engineering"
+      ],
+      "credit_url": [
+        "Photo source",
+        "link",
+        "https://www.msoe.edu/alumni/awards-recognition/wall-of-distinction/randy-crump-77/"
+      ]
+    }
+  },
+  "local": {
+    "tab": "home",
+    "label": "In Milwaukee",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "In Milwaukee"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Building a business and <em>mentoring teens</em>"
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Discover the Memoir"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@book"
+      ]
+    }
+  },
+  "work": {
+    "tab": "shared",
+    "label": "Milwaukee organizations",
+    "fields": {
+      "items": [
+        "Profiles",
+        "list",
+        [
+          {
+            "image": "assets/images/prism.jpg",
+            "alt": "Prism Technical logo",
+            "name": "Prism Technical",
+            "body": "Randy leads Prism Technical, a consulting firm that helps communities and businesses take part in major construction projects. Its work includes Miller Park, Lambeau Field and Fiserv Forum. In 2026, his alma mater named him to its Alumni Wall of Distinction."
+          },
+          {
+            "image": "assets/images/dream-chasing.webp",
+            "alt": "Dream Chasing crest",
+            "name": "Dream Chasing",
+            "body": "Randy and Joann cofounded Dream Chasing at Solomon Community Temple United Methodist Church. Over nine years, they helped 107 teens explore more than 70 colleges and universities. Those trips became the heart of their book."
+          }
+        ],
+        {
+          "image": [
+            "Logo",
+            "image"
+          ],
+          "alt": [
+            "Logo description",
+            "line"
+          ],
+          "name": [
+            "Organization",
+            "line"
+          ],
+          "body": [
+            "Profile",
+            "inline"
+          ]
+        }
+      ]
+    }
+  },
+  "gallery": {
+    "tab": "shared",
+    "label": "College tour photo album",
+    "fields": {
+      "photos": [
+        "Slides",
+        "list",
+        [
+          {
+            "image": "assets/images/emory.jpg",
+            "alt": "Dream Chasers at Emory University in Atlanta, Georgia.",
+            "short": "Emory University, Atlanta",
+            "long": "Dream Chasers at Emory University in Atlanta, Georgia."
+          },
+          {
+            "image": "assets/images/tennessee.jpg",
+            "alt": "The group at Tennessee State University in Nashville.",
+            "short": "Tennessee State, Nashville",
+            "long": "The group at Tennessee State University in Nashville."
+          },
+          {
+            "image": "assets/images/princeton.jpg",
+            "alt": "A walk through Princeton University in New Jersey.",
+            "short": "Princeton University, New Jersey",
+            "long": "A walk through Princeton University in New Jersey."
+          },
+          {
+            "image": "assets/images/madison.jpg",
+            "alt": "Randy and Joann with four Dream Chasers near the University of Wisconsin campus, around 2010.",
+            "short": "Near UW–Madison, circa 2010",
+            "long": "Randy and Joann with four Dream Chasers near the University of Wisconsin campus, around 2010."
+          },
+          {
+            "image": "assets/images/pittsburgh.jpg",
+            "alt": "Dinner after church in Pittsburgh, Pennsylvania.",
+            "short": "Dinner in Pittsburgh",
+            "long": "Dinner after church in Pittsburgh, Pennsylvania."
+          }
+        ],
+        {
+          "image": [
+            "Photo",
+            "image"
+          ],
+          "alt": [
+            "Image description",
+            "line"
+          ],
+          "short": [
+            "Homepage caption",
+            "line"
+          ],
+          "long": [
+            "Book page caption",
+            "line"
+          ]
+        }
+      ]
+    }
+  },
+  "timeline": {
+    "tab": "home",
+    "label": "From the archives",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Milestones in Milwaukee"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "From the <em>archives</em>"
+      ],
+      "items": [
+        "Milestones",
+        "list",
+        [
+          {
+            "date": "1984",
+            "title": "Randy starts Aptech",
+            "body": "He leaves Cutler-Hammer to start an electrical supply company. <em>Black Enterprise</em> later profiles his team’s work in industrial automation."
+          },
+          {
+            "date": "1994",
+            "title": "Success Runs in Our Race",
+            "body": "George C. Fraser features Randy’s engineering career in his book on networking in the Black community."
+          },
+          {
+            "date": "1999",
+            "title": "Dream Chasing begins",
+            "body": "Randy and Joann start taking teenagers from their Milwaukee church to visit Wisconsin colleges."
+          },
+          {
+            "date": "2026",
+            "title": "Alumni Wall of Distinction",
+            "body": "The Milwaukee School of Engineering honors Randy for his career and service to the community."
+          }
+        ],
+        {
+          "date": [
+            "Year",
+            "line"
+          ],
+          "title": [
+            "Heading",
+            "line"
+          ],
+          "body": [
+            "Description",
+            "inline"
+          ]
+        }
+      ],
+      "caption": [
+        "Clipping caption",
+        "inline",
+        "<em>Black Enterprise</em> / “Automation Meets Applied Service”"
+      ],
+      "button": [
+        "Clipping button",
+        "line",
+        "Read the Clipping"
+      ]
+    }
+  },
+  "journal": {
+    "tab": "home",
+    "label": "Latest stories",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "From the blog"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Stories from the road"
+      ],
+      "all": [
+        "View more link label",
+        "line",
+        "View All Stories"
+      ],
+      "all_url": [
+        "View more link destination",
+        "link",
+        "@blog"
+      ]
+    }
+  },
+  "faq": {
+    "tab": "home",
+    "label": "Frequently asked questions",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "For readers"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Frequently asked <em>questions</em>"
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Ask a Question"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@contact"
+      ],
+      "open": [
+        "Expand the first answer initially",
+        "check",
+        "1"
+      ],
+      "items": [
+        "Questions",
+        "list",
+        [
+          {
+            "title": "Who is the memoir for?",
+            "body": "Randy wrote it for anyone who wants to help a young person plan for life after high school. Parents, teachers and mentors will find stories they can use to start conversations about work, college and money."
+          },
+          {
+            "title": "What was Dream Chasing?",
+            "body": "Randy and Joann started the mentoring program at Solomon Community Temple United Methodist Church in Milwaukee. Teens met working professionals on Saturdays, raised money together and visited more than 70 campuses over nine years."
+          },
+          {
+            "title": "Can I read a sample of the book?",
+            "body": "Yes. <button type=\"button\" data-dialog=\"excerpt\"> Read the opening of the preface</button>, “The Size of a Dream,” or browse <a href=\"@blog\">four short excerpts</a> about family, mentoring and college tours."
+          },
+          {
+            "title": "How do I order a copy or a classroom set?",
+            "body": "<button type=\"button\" data-dialog=\"order\"> Contact The Empire Publishers </button> for availability and pricing. For a school, book club or community group, include the number of copies you need and your preferred delivery date."
+          },
+          {
+            "title": "How can I invite Randy to speak?",
+            "body": "Use the <a href=\"@contact?topic=speaking\">speaking invitation form</a> to share your event date, location and audience. For a podcast or press interview, choose <a href=\"@contact?topic=media\">media and interviews</a>."
+          }
+        ],
+        {
+          "title": [
+            "Question",
+            "line"
+          ],
+          "body": [
+            "Answer",
+            "inline"
+          ]
+        }
+      ]
+    }
+  },
+  "book_intro": {
+    "tab": "book",
+    "label": "Book introduction",
+    "fields": {
+      "kicker": [
+        "Small heading",
+        "inline",
+        "About the book"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Beyond Our<br>Ancestors’<br><em>Wildest Dreams</em>"
+      ],
+      "subtitle": [
+        "Subtitle",
+        "inline",
+        "Lighting a Fire in the Mind of a Child"
+      ],
+      "byline": [
+        "Author credit",
+        "inline",
+        "By <strong>Randy Crump</strong> with Joann Crump"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "In 1999, a van full of Milwaukee teenagers fell silent when Randy asked what they planned to do after high school. This memoir tells the story of what he and his wife, Joann, did next."
+      ],
+      "button0": [
+        "Order button",
+        "line",
+        "Get the Book"
+      ],
+      "button1": [
+        "Excerpt button",
+        "line",
+        "Read an Excerpt"
+      ]
+    }
+  },
+  "journey": {
+    "tab": "book",
+    "label": "Dream Chasing",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Dream Chasing"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "It started with<br><em>one question</em>"
+      ],
+      "lead": [
+        "Introduction",
+        "inline",
+        "“What are you going to do when you graduate from high school?”"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Some of the teens had already ruled out college because of the cost. Randy remembered sitting at his own kitchen counter, adding up the numbers in his son’s acceptance letters."
+      ],
+      "body2": [
+        "Paragraph 2",
+        "inline",
+        "He and Joann started close to home, touring schools in Wisconsin. Soon the teenagers were planning trips across the country, washing cars to raise money and talking with people whose jobs they had never heard of."
+      ],
+      "body3": [
+        "Paragraph 3",
+        "inline",
+        "The Crumps called the program Dream Chasing. In this book, Randy shares what worked, what went wrong and where a new mentor might begin."
+      ],
+      "stats": [
+        "Statistics",
+        "list",
+        [
+          {
+            "label": "Years on the road",
+            "number": "9"
+          },
+          {
+            "label": "Teenagers",
+            "number": "107"
+          },
+          {
+            "label": "Colleges and universities",
+            "number": "70+"
+          }
+        ],
+        {
+          "label": [
+            "Label",
+            "line"
+          ],
+          "number": [
+            "Number",
+            "line"
+          ]
+        }
+      ]
+    }
+  },
+  "chapters": {
+    "tab": "book",
+    "label": "Chapter guide",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Inside the memoir"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Chapter by chapter"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Start with the preface, “The Size of a Dream,” or explore the nine chapters below."
+      ],
+      "button": [
+        "Sample button",
+        "line",
+        "Read an Excerpt"
+      ],
+      "items": [
+        "Chapters",
+        "list",
+        [
+          {
+            "title": "The Dreamer",
+            "body": "Randy looks back at his first mentors, his years in engineering and the risks of starting his own business."
+          },
+          {
+            "title": "Borders You Can’t See",
+            "body": "A short drive across Milwaukee can take a teenager beyond the streets they know. What keeps those streets so far apart?"
+          },
+          {
+            "title": "Call to Action",
+            "body": "After a conversation in a church van, Randy and Joann begin inviting teenagers to see college campuses for themselves."
+          },
+          {
+            "title": "Be Something",
+            "body": "On Saturday mornings, a plumber, a judge and other guests tell the students what it took to do the work they love."
+          },
+          {
+            "title": "Putting in the Work",
+            "body": "The teenagers wash cars, sell tickets and learn how many pennies it takes to travel a mile."
+          },
+          {
+            "title": "Pinch Yourself",
+            "body": "Halfway through a college tour, a young woman stands beside a hotel pool and wonders if she’s dreaming."
+          },
+          {
+            "title": "Be the One",
+            "body": "A lesson from Lafayette’s school art contest follows Randy into his work with the Dream Chasers."
+          },
+          {
+            "title": "Go Together",
+            "body": "As the trips grow, the Crumps draw on a community of parents, chaperones and people willing to help."
+          },
+          {
+            "title": "…And Looking Ahead",
+            "body": "Randy catches up with former Dream Chasers and offers a first step for anyone who wants to mentor a young person."
+          }
+        ],
+        {
+          "title": [
+            "Chapter title",
+            "line"
+          ],
+          "body": [
+            "Summary",
+            "inline"
+          ]
+        }
+      ]
+    }
+  },
+  "about": {
+    "tab": "author",
+    "label": "Author biography",
+    "fields": {
+      "kicker": [
+        "Small heading",
+        "inline",
+        "About the author"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Randy <em>Crump</em>"
+      ],
+      "lead": [
+        "Introduction",
+        "inline",
+        "An electrical engineer, entrepreneur and mentor from Milwaukee, Wisconsin."
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Randy Crump was a young father with a promise to keep. He had told his mother he would go to college. While raising their son, Lafayette, both Randy and Joann earned degrees."
+      ],
+      "body2": [
+        "Paragraph 2",
+        "inline",
+        "Randy graduated from the Milwaukee School of Engineering in 1977. He went from intern to sales engineer at Cutler-Hammer, then founded his own electrical wholesale and fabrication business, Aptech, in 1984."
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Invite Randy to Speak"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@contact?topic=speaking"
+      ],
+      "portrait": [
+        "Author portrait",
+        "image",
+        "assets/images/randy-crump.webp"
+      ],
+      "portrait_alt": [
+        "Author portrait description",
+        "line",
+        "Randy Crump, author and co-founder of Dream Chasing"
+      ],
+      "credit": [
+        "Photo credit",
+        "line",
+        "Photo via Milwaukee School of Engineering"
+      ],
+      "credit_url": [
+        "Photo source",
+        "link",
+        "https://www.msoe.edu/alumni/awards-recognition/wall-of-distinction/randy-crump-77/"
+      ]
+    }
+  },
+  "orgs": {
+    "tab": "author",
+    "label": "In Milwaukee",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "In Milwaukee"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Building a business and mentoring teens"
+      ],
+      "button": [
+        "Link label",
+        "line",
+        "Discover the Memoir"
+      ],
+      "button_url": [
+        "Link destination",
+        "link",
+        "@book"
+      ]
+    }
+  },
+  "press": {
+    "tab": "author",
+    "label": "Randy in print",
+    "fields": {
+      "visible": [
+        "Show this section",
+        "check",
+        "1"
+      ],
+      "kicker": [
+        "Small heading",
+        "inline",
+        "From the archives"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Randy in print"
+      ],
+      "press0": [
+        "Feature 1",
+        "inline",
+        "Black Enterprise"
+      ],
+      "detail0": [
+        "Details",
+        "inline",
+        "In “Automation Meets Applied Service,” Mary C. Lewis profiled Randy’s Milwaukee company, Aptech. His team sold industrial equipment and taught customers how to use it. In the photo, Randy and application specialist Bruce Butler watch a robotic arm at work."
+      ],
+      "press1": [
+        "Feature 2",
+        "inline",
+        "Success Runs in Our Race"
+      ],
+      "detail1": [
+        "Details",
+        "inline",
+        "George C. Fraser featured Randy’s engineering career in his 1994 book <em>Success Runs in Our Race</em>, a collection of lessons on networking in the Black community."
+      ],
+      "button": [
+        "View button",
+        "line",
+        "View the Clipping"
+      ]
+    }
+  },
+  "inquiries": {
+    "tab": "contact",
+    "label": "Contact introduction",
+    "fields": {
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Contact"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Get in <em>touch</em>"
+      ],
+      "lead": [
+        "Introduction",
+        "inline",
+        "Invite Randy to speak, request an interview or ask about the book."
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "For a school visit or community event, please include your location, preferred dates and who will be in the audience."
+      ],
+      "orders": [
+        "Publisher description",
+        "inline",
+        "For book orders and messages for Randy"
+      ]
+    }
+  },
+  "form": {
+    "tab": "contact",
+    "label": "Contact form and draft",
+    "fields": {
+      "heading": [
+        "Heading",
+        "inline",
+        "Write a message"
+      ],
+      "name": [
+        "Field label for name",
+        "line",
+        "Your name"
+      ],
+      "email": [
+        "Field label for email",
+        "line",
+        "Email address"
+      ],
+      "topic": [
+        "Field label for topic",
+        "line",
+        "What’s this about?"
+      ],
+      "message": [
+        "Field label for message",
+        "line",
+        "Your message"
+      ],
+      "topic_general": [
+        "Topic for general",
+        "line",
+        "A note for Randy"
+      ],
+      "topic_book": [
+        "Topic for book",
+        "line",
+        "Book orders and availability"
+      ],
+      "topic_speaking": [
+        "Topic for speaking",
+        "line",
+        "Speaking invitation"
+      ],
+      "topic_media": [
+        "Topic for media",
+        "line",
+        "Media and interviews"
+      ],
+      "hint_name": [
+        "Placeholder for name",
+        "line",
+        "Full name"
+      ],
+      "hint_email": [
+        "Placeholder for email",
+        "line",
+        "you@example.com"
+      ],
+      "hint_message": [
+        "Placeholder for message",
+        "line",
+        "Write your message here…"
+      ],
+      "submit": [
+        "Prepare button",
+        "line",
+        "Create Email"
+      ],
+      "note": [
+        "Form note",
+        "inline",
+        "Review your draft here, then send it to the publisher from your email app."
+      ],
+      "draft": [
+        "Draft heading",
+        "inline",
+        "Your email draft"
+      ],
+      "to": [
+        "Recipient label",
+        "line",
+        "To"
+      ],
+      "send": [
+        "Open email app",
+        "line",
+        "Open Email App"
+      ],
+      "copy": [
+        "Copy button",
+        "line",
+        "Copy Message"
+      ],
+      "copied": [
+        "Copied message",
+        "line",
+        "Message copied."
+      ],
+      "selected": [
+        "Manual copy message",
+        "line",
+        "Message selected. Use your device’s Copy command."
+      ],
+      "required": [
+        "Empty field warning",
+        "line",
+        "Please fill out this field."
+      ]
+    }
+  },
+  "listing": {
+    "tab": "blog",
+    "label": "Blog and post cards",
+    "fields": {
+      "kicker": [
+        "Small heading",
+        "inline",
+        "Randy’s blog"
+      ],
+      "heading": [
+        "Heading",
+        "inline",
+        "Stories from <em>the road</em>"
+      ],
+      "body": [
+        "Paragraph",
+        "inline",
+        "Selections from the memoir on family, mentoring and campus visits."
+      ],
+      "more": [
+        "More stories heading",
+        "inline",
+        "More stories"
+      ],
+      "read": [
+        "Read link",
+        "line",
+        "Read Story"
+      ],
+      "all": [
+        "All categories filter",
+        "line",
+        "All"
+      ],
+      "minutes": [
+        "Reading time suffix",
+        "line",
+        "min read"
+      ],
+      "empty": [
+        "Empty posts message",
+        "line",
+        "New stories are coming soon."
+      ],
+      "fallback": [
+        "Default story photograph",
+        "image",
+        "assets/images/princeton.jpg"
+      ]
+    }
+  },
+  "article": {
+    "tab": "blog",
+    "label": "Story detail page",
+    "fields": {
+      "back": [
+        "Blog return label",
+        "line",
+        "All Stories"
+      ],
+      "back_url": [
+        "Blog return destination",
+        "link",
+        "@blog"
+      ],
+      "portrait": [
+        "Byline portrait",
+        "image",
+        "assets/images/randy-crump.webp"
+      ],
+      "byline": [
+        "Default byline",
+        "line",
+        "By Randy Crump"
+      ],
+      "credit": [
+        "Book credit",
+        "inline",
+        "From <a href=\"@book\"><em>Beyond Our Ancestors’ Wildest Dreams</em></a> by Randy Crump with Joann Crump."
+      ],
+      "order": [
+        "Order button",
+        "line",
+        "Get the Book"
+      ],
+      "next": [
+        "Next story label",
+        "inline",
+        "Next story"
+      ]
+    }
+  },
+  "design": {
+    "tab": "global",
+    "label": "Colors and motion",
+    "fields": {
+      "paper": [
+        "Background",
+        "color",
+        "#fbf8f1"
+      ],
+      "sand": [
+        "Section background",
+        "color",
+        "#f3ede2"
+      ],
+      "ink": [
+        "Text",
+        "color",
+        "#271f18"
+      ],
+      "muted": [
+        "Secondary text",
+        "color",
+        "#5c544b"
+      ],
+      "rust": [
+        "Accent",
+        "color",
+        "#973b22"
+      ],
+      "hover": [
+        "Hover",
+        "color",
+        "#762912"
+      ],
+      "gold": [
+        "Gold",
+        "color",
+        "#d9a466"
+      ],
+      "hero": [
+        "Hero title highlight",
+        "color",
+        "#f2c38d"
+      ],
+      "button": [
+        "Hero buttons",
+        "color",
+        "#efbf85"
+      ],
+      "shade": [
+        "Hero background",
+        "color",
+        "#241a15"
+      ],
+      "motion": [
+        "Use animations when the visitor allows motion",
+        "check",
+        "1"
+      ],
+      "display": [
+        "Display font",
+        "font",
+        "DM Serif Display"
+      ],
+      "body": [
+        "Body font",
+        "font",
+        "DM Sans"
+      ],
+      "sub": [
+        "Subtitle font",
+        "font",
+        "Manrope"
+      ]
+    }
+  },
+  "seo": {
+    "tab": "global",
+    "label": "Page descriptions",
+    "fields": {
+      "home": [
+        "Home",
+        "line",
+        "Discover Randy Crump’s memoir about raising a family in Milwaukee, mentoring 107 teenagers and taking them on the road to more than 70 colleges."
+      ],
+      "book": [
+        "Book",
+        "line",
+        "Read a sample of Randy and Joann Crump’s memoir, explore the chapters and see photographs from nine years of Dream Chasing college tours."
+      ],
+      "author": [
+        "Author",
+        "line",
+        "Meet Randy Crump, Milwaukee engineer, entrepreneur, author and co-founder of Dream Chasing. Explore his career and the Black Enterprise feature on Aptech."
+      ],
+      "contact": [
+        "Contact",
+        "line",
+        "Contact the publisher about Randy Crump’s memoir, speaking engagements, interview requests and book orders."
+      ],
+      "blog": [
+        "Blog",
+        "line",
+        "Read stories from Randy Crump’s memoir about his family in Milwaukee, mentoring teenagers and taking Dream Chasers on the road."
+      ]
+    }
+  }
+}
