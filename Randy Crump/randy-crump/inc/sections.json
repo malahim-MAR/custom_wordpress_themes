@@ -246,78 +246,6 @@
       ]
     }
   },
-  "invite_book": {
-    "tab": "footer",
-    "label": "Invitation on the book page",
-    "fields": {
-      "visible": [
-        "Show this section",
-        "check",
-        "1"
-      ],
-      "kicker": [
-        "Small heading",
-        "inline",
-        "Behind the memoir"
-      ],
-      "heading": [
-        "Heading",
-        "inline",
-        "Meet <em>Randy Crump</em>"
-      ],
-      "body": [
-        "Paragraph",
-        "inline",
-        "Get to know the Milwaukee engineer, father and mentor behind Dream Chasing."
-      ],
-      "button": [
-        "Link label",
-        "line",
-        "About the Author"
-      ],
-      "button_url": [
-        "Link destination",
-        "link",
-        "@author"
-      ]
-    }
-  },
-  "invite_contact": {
-    "tab": "footer",
-    "label": "Invitation on the contact page",
-    "fields": {
-      "visible": [
-        "Show this section",
-        "check",
-        "1"
-      ],
-      "kicker": [
-        "Small heading",
-        "inline",
-        "The memoir"
-      ],
-      "heading": [
-        "Heading",
-        "inline",
-        "Inside <em>Dream Chasing</em>"
-      ],
-      "body": [
-        "Paragraph",
-        "inline",
-        "Meet the teenagers who turned Saturday mornings at church into road trips across the country."
-      ],
-      "button": [
-        "Link label",
-        "line",
-        "Explore the Book"
-      ],
-      "button_url": [
-        "Link destination",
-        "link",
-        "@book"
-      ]
-    }
-  },
   "foot": {
     "tab": "footer",
     "label": "Footer links",
@@ -403,7 +331,7 @@
   },
   "foot_home": {
     "tab": "footer",
-    "label": "Homepage social links and credit",
+    "label": "Social links and publisher credit",
     "fields": {
       "social": [
         "Social heading",
@@ -444,32 +372,6 @@
         "Publisher logo description",
         "line",
         "empire publishers logo"
-      ]
-    }
-  },
-  "foot_inner": {
-    "tab": "footer",
-    "label": "Interior pages and copyright",
-    "fields": {
-      "location": [
-        "Location",
-        "line",
-        "Milwaukee, Wisconsin"
-      ],
-      "inquiries": [
-        "Publisher heading",
-        "inline",
-        "Book inquiries"
-      ],
-      "copyright": [
-        "Copyright",
-        "line",
-        "© 2026 Randy Crump. All rights reserved."
-      ],
-      "top": [
-        "Return link",
-        "line",
-        "Back to top"
       ]
     }
   },

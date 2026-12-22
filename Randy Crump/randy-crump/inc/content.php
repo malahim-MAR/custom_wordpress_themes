@@ -110,8 +110,7 @@ function rc_navigation() {
     }
 }
 function rc_invitation() {
-    $key = array( 'book' => 'invite_book', 'contact' => 'invite_contact' )[ rc_layout() ] ?? 'invite';
-    if ( rc_val( $key . '.visible' ) ) get_template_part( 'parts/' . $key );
+    if ( rc_val( 'invite.visible' ) ) get_template_part( 'parts/invite' );
 }
 function rc_fonts() {
     return array( 'DM Serif Display', 'DM Sans', 'Manrope', 'Newsreader', 'Georgia', 'Arial', 'Allison' );
